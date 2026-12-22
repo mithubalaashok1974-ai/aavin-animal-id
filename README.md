@@ -4,6 +4,8 @@ Offline cattle registration and muzzle biometric recognition for Android, built 
 
 ## Use the application
 
+Team members can run the ready-made Android installer from the [project releases](https://github.com/mithubalaashok1974-ai/aavin-animal-id/releases). See [Presentation guide](PRESENTATION.md) for laptop setup and the complete registration and identification walkthrough.
+
 1. Open Animal ID and select **Register animal**.
 2. Enter an animal label and add 3–5 separate photographs of the same muzzle. Camera, photo gallery and a bundled public reference collection are available.
 3. Place the muzzle inside the adjustable photograph frame. Keep visible ridge and bead texture in the selection.
