@@ -1,0 +1,12 @@
+{
+  "testSource": "Muzzle Cow New Dataset (Zenodo 7988559), official test folder",
+  "referenceImages": 150,
+  "testImages": 59,
+  "excludedExactDuplicates": 1,
+  "top1Correct": 58,
+  "acceptedCorrect": 46,
+  "wrongAccepts": 0,
+  "rejectedKnown": 13,
+  "unknownTrials": 59,
+  "unknownFalseAccepts": 0
+}

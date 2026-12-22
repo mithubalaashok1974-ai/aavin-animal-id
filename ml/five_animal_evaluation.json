@@ -1,0 +1,130 @@
+{
+  "enrolledIdentities": 5,
+  "knownQueries": 9,
+  "correctAccepted": 7,
+  "incorrectAccepted": 0,
+  "unknownQueries": 6,
+  "unknownAccepted": 0,
+  "trials": [
+    {
+      "sourceIdentity": "01",
+      "photo": "Alternate 1",
+      "acceptedIdentity": "01",
+      "topCandidate": "01",
+      "consistentPoints": 326,
+      "runnerUpPoints": 5
+    },
+    {
+      "sourceIdentity": "01",
+      "photo": "Alternate 2",
+      "acceptedIdentity": "01",
+      "topCandidate": "01",
+      "consistentPoints": 259,
+      "runnerUpPoints": 4
+    },
+    {
+      "sourceIdentity": "02",
+      "photo": "Alternate 1",
+      "acceptedIdentity": "02",
+      "topCandidate": "02",
+      "consistentPoints": 25,
+      "runnerUpPoints": 8
+    },
+    {
+      "sourceIdentity": "02",
+      "photo": "Alternate 2",
+      "acceptedIdentity": "02",
+      "topCandidate": "02",
+      "consistentPoints": 66,
+      "runnerUpPoints": 4
+    },
+    {
+      "sourceIdentity": "03",
+      "photo": "Alternate 1",
+      "acceptedIdentity": "03",
+      "topCandidate": "03",
+      "consistentPoints": 240,
+      "runnerUpPoints": 5
+    },
+    {
+      "sourceIdentity": "03",
+      "photo": "Alternate 2",
+      "acceptedIdentity": null,
+      "topCandidate": "03",
+      "consistentPoints": 6,
+      "runnerUpPoints": 4
+    },
+    {
+      "sourceIdentity": "04",
+      "photo": "Alternate 1",
+      "acceptedIdentity": null,
+      "topCandidate": "04",
+      "consistentPoints": 12,
+      "runnerUpPoints": 9
+    },
+    {
+      "sourceIdentity": "04",
+      "photo": "Alternate 2",
+      "acceptedIdentity": "04",
+      "topCandidate": "04",
+      "consistentPoints": 61,
+      "runnerUpPoints": 6
+    },
+    {
+      "sourceIdentity": "05",
+      "photo": "Alternate 1",
+      "acceptedIdentity": "05",
+      "topCandidate": "05",
+      "consistentPoints": 23,
+      "runnerUpPoints": 7
+    },
+    {
+      "sourceIdentity": "06",
+      "photo": "Alternate 1",
+      "acceptedIdentity": null,
+      "topCandidate": "02",
+      "consistentPoints": 5,
+      "runnerUpPoints": 4
+    },
+    {
+      "sourceIdentity": "06",
+      "photo": "Alternate 2",
+      "acceptedIdentity": null,
+      "topCandidate": "03",
+      "consistentPoints": 7,
+      "runnerUpPoints": 6
+    },
+    {
+      "sourceIdentity": "07",
+      "photo": "Alternate 1",
+      "acceptedIdentity": null,
+      "topCandidate": "03",
+      "consistentPoints": 8,
+      "runnerUpPoints": 6
+    },
+    {
+      "sourceIdentity": "07",
+      "photo": "Alternate 2",
+      "acceptedIdentity": null,
+      "topCandidate": "05",
+      "consistentPoints": 6,
+      "runnerUpPoints": 6
+    },
+    {
+      "sourceIdentity": "08",
+      "photo": "Alternate 1",
+      "acceptedIdentity": null,
+      "topCandidate": "03",
+      "consistentPoints": 6,
+      "runnerUpPoints": 5
+    },
+    {
+      "sourceIdentity": "08",
+      "photo": "Alternate 2",
+      "acceptedIdentity": null,
+      "topCandidate": "05",
+      "consistentPoints": 6,
+      "runnerUpPoints": 6
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+[
+  {
+    "label": "01",
+    "sourceId": "sapi_a",
+    "images": [
+      {
+        "asset": "assets/reference/images/sapi_a_reference_1.jpg",
+        "label": "Reference 1",
+        "original": "sapi_a_1.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a_reference_2.jpg",
+        "label": "Reference 2",
+        "original": "sapi_a_2.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a_reference_3.jpg",
+        "label": "Reference 3",
+        "original": "sapi_a_3.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a_reference_4.jpg",
+        "label": "Reference 4",
+        "original": "sapi_a_4.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a_reference_5.jpg",
+        "label": "Reference 5",
+        "original": "sapi_a_5.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a_alternate_1.jpg",
+        "label": "Alternate 1",
+        "original": "sapi_a_10.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a_alternate_2.jpg",
+        "label": "Alternate 2",
+        "original": "sapi_a_6.jpg"
+      }
+    ]
+  },
+  {
+    "label": "02",
+    "sourceId": "sapi_a1",
+    "images": [
+      {
+        "asset": "assets/reference/images/sapi_a1_reference_1.jpg",
+        "label": "Reference 1",
+        "original": "sapi_a1_15.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a1_reference_2.jpg",
+        "label": "Reference 2",
+        "original": "sapi_a1_2.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a1_reference_3.jpg",
+        "label": "Reference 3",
+        "original": "sapi_a1_4.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a1_reference_4.jpg",
+        "label": "Reference 4",
+        "original": "sapi_a1_6.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a1_reference_5.jpg",
+        "label": "Reference 5",
+        "original": "sapi_a1_7.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a1_alternate_1.jpg",
+        "label": "Alternate 1",
+        "original": "sapi_a1_17.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_a1_alternate_2.jpg",
+        "label": "Alternate 2",
+        "original": "sapi_a1_5.jpg"
+      }
+    ]
+  },
+  {
+    "label": "03",
+    "sourceId": "sapi_b",
+    "images": [
+      {
+        "asset": "assets/reference/images/sapi_b_reference_1.jpg",
+        "label": "Reference 1",
+        "original": "sapi_b_3.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b_reference_2.jpg",
+        "label": "Reference 2",
+        "original": "sapi_b_4.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b_reference_3.jpg",
+        "label": "Reference 3",
+        "original": "sapi_b_6.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b_reference_4.jpg",
+        "label": "Reference 4",
+        "original": "sapi_b_7.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b_reference_5.jpg",
+        "label": "Reference 5",
+        "original": "sapi_b_8.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b_alternate_1.jpg",
+        "label": "Alternate 1",
+        "original": "sapi_b_1.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b_alternate_2.jpg",
+        "label": "Alternate 2",
+        "original": "sapi_b_5.jpg"
+      }
+    ]
+  },
+  {
+    "label": "04",
+    "sourceId": "sapi_b1",
+    "images": [
+      {
+        "asset": "assets/reference/images/sapi_b1_reference_1.jpg",
+        "label": "Reference 1",
+        "original": "sapi_b1_15.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b1_reference_2.jpg",
+        "label": "Reference 2",
+        "original": "sapi_b1_4.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b1_reference_3.jpg",
+        "label": "Reference 3",
+        "original": "sapi_b1_6.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b1_reference_4.jpg",
+        "label": "Reference 4",
+        "original": "sapi_b1_7.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b1_reference_5.jpg",
+        "label": "Reference 5",
+        "original": "sapi_b1_8.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b1_alternate_1.jpg",
+        "label": "Alternate 1",
+        "original": "sapi_b1_16.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_b1_alternate_2.jpg",
+        "label": "Alternate 2",
+        "original": "sapi_b1_5.jpg"
+      }
+    ]
+  },
+  {
+    "label": "05",
+    "sourceId": "sapi_c",
+    "images": [
+      {
+        "asset": "assets/reference/images/sapi_c_reference_1.jpg",
+        "label": "Reference 1",
+        "original": "sapi_c_1.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c_reference_2.jpg",
+        "label": "Reference 2",
+        "original": "sapi_c_5.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c_reference_3.jpg",
+        "label": "Reference 3",
+        "original": "sapi_c_6.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c_reference_4.jpg",
+        "label": "Reference 4",
+        "original": "sapi_c_7.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c_reference_5.jpg",
+        "label": "Reference 5",
+        "original": "sapi_c_8.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c_alternate_1.jpg",
+        "label": "Alternate 1",
+        "original": "sapi_c_5.jpg"
+      }
+    ]
+  },
+  {
+    "label": "06",
+    "sourceId": "sapi_c1",
+    "images": [
+      {
+        "asset": "assets/reference/images/sapi_c1_reference_1.jpg",
+        "label": "Reference 1",
+        "original": "sapi_c1_13.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c1_reference_2.jpg",
+        "label": "Reference 2",
+        "original": "sapi_c1_2.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c1_reference_3.jpg",
+        "label": "Reference 3",
+        "original": "sapi_c1_4.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c1_reference_4.jpg",
+        "label": "Reference 4",
+        "original": "sapi_c1_5.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c1_reference_5.jpg",
+        "label": "Reference 5",
+        "original": "sapi_c1_6.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c1_alternate_1.jpg",
+        "label": "Alternate 1",
+        "original": "sapi_c1_15.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_c1_alternate_2.jpg",
+        "label": "Alternate 2",
+        "original": "sapi_c1_3.jpg"
+      }
+    ]
+  },
+  {
+    "label": "07",
+    "sourceId": "sapi_d",
+    "images": [
+      {
+        "asset": "assets/reference/images/sapi_d_reference_1.jpg",
+        "label": "Reference 1",
+        "original": "sapi_d_3.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d_reference_2.jpg",
+        "label": "Reference 2",
+        "original": "sapi_d_4.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d_reference_3.jpg",
+        "label": "Reference 3",
+        "original": "sapi_d_6.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d_reference_4.jpg",
+        "label": "Reference 4",
+        "original": "sapi_d_7.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d_reference_5.jpg",
+        "label": "Reference 5",
+        "original": "sapi_d_8.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d_alternate_1.jpg",
+        "label": "Alternate 1",
+        "original": "sapi_d_1.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d_alternate_2.jpg",
+        "label": "Alternate 2",
+        "original": "sapi_d_2.jpg"
+      }
+    ]
+  },
+  {
+    "label": "08",
+    "sourceId": "sapi_d1",
+    "images": [
+      {
+        "asset": "assets/reference/images/sapi_d1_reference_1.jpg",
+        "label": "Reference 1",
+        "original": "sapi_d1_1.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d1_reference_2.jpg",
+        "label": "Reference 2",
+        "original": "sapi_d1_2.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d1_reference_3.jpg",
+        "label": "Reference 3",
+        "original": "sapi_d1_3.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d1_reference_4.jpg",
+        "label": "Reference 4",
+        "original": "sapi_d1_5.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d1_reference_5.jpg",
+        "label": "Reference 5",
+        "original": "sapi_d1_6.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d1_alternate_1.jpg",
+        "label": "Alternate 1",
+        "original": "sapi_d1_4.jpg"
+      },
+      {
+        "asset": "assets/reference/images/sapi_d1_alternate_2.jpg",
+        "label": "Alternate 2",
+        "original": "sapi_d1_8.jpg"
+      }
+    ]
+  }
+]

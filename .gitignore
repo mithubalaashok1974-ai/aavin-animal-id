@@ -1,0 +1,36 @@
+# Downloaded training and evaluation datasets
+/datasets/raw/
+
+# Generated installers and demonstration captures
+/release/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Android and Flutter generated files
+.gradle/
+.kotlin/
+.cxx/
+.dart_tool/
+.flutter-plugins-dependencies
+local.properties
+
+# IDE and operating-system files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local credentials and signing keys
+.env
+.env.*
+!.env.example
+key.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
